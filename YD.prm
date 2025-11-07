@@ -1,0 +1,14 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               128M
+Start Address      0x00000000
+End Address        0x07FFFFFF
+Checksum           0xBF076013
+Fill Value         0xFF
+
+Addr1         Addr2         Date                    File(s)                                                                                                                      Checksum
+0x00000000    0x003A607B    Nov 10 16:35:20 2024    C:/Users/time/Desktop/Ov5640_Target_checking/100T_HDMI/ov5640_target_check/ov5640_target_check.runs/impl_1/ov5640_lcd.bit    0x012D7B97
+File Checksum Total                                                                                                                                                              0x012D7B97

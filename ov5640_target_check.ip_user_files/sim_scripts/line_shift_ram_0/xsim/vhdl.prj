@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../ov5640_target_check.gen/sources_1/ip/line_shift_ram_0/sim/line_shift_ram_0.vhd" \
+
+# Do not sort compile order
+nosort

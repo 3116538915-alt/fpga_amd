@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2.2 (64-bit)
+# SW Build 4126759 on Thu Feb  8 23:53:51 MST 2024
+# IP Build 4126054 on Fri Feb  9 11:39:09 MST 2024
+# SharedData Build 4115275 on Tue Jan 30 00:40:57 MST 2024
+# Start of session at: Sat Oct 11 18:53:47 2025
+# Process ID: 19568
+# Current directory: D:/xwechat_files/wxid_58jwl1ijem5t22_2917/msg/file/2025-10/100T_HDMI/100T_HDMI/ov5640_target_check/ov5640_target_check.runs/axi_ddr3_synth_1
+# Command line: vivado.exe -log axi_ddr3.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source axi_ddr3.tcl
+# Log file: D:/xwechat_files/wxid_58jwl1ijem5t22_2917/msg/file/2025-10/100T_HDMI/100T_HDMI/ov5640_target_check/ov5640_target_check.runs/axi_ddr3_synth_1/axi_ddr3.vds
+# Journal file: D:/xwechat_files/wxid_58jwl1ijem5t22_2917/msg/file/2025-10/100T_HDMI/100T_HDMI/ov5640_target_check/ov5640_target_check.runs/axi_ddr3_synth_1\vivado.jou
+# Running On: wow-, OS: Windows, CPU Frequency: 3187 MHz, CPU Physical cores: 12, Host memory: 16890 MB
+#-----------------------------------------------------------
+source axi_ddr3.tcl -notrace

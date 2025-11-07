@@ -1,0 +1,41 @@
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do {matrix_3x3_tb_simulate.do}
+# vsim -voptargs=""+acc"" -L xbip_utils_v3_0_9 -L c_reg_fd_v12_0_5 -L c_mux_bit_v12_0_5 -L c_shift_ram_v12_0_12 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm -lib xil_defaultlib xil_defaultlib.matrix_3x3_tb xil_defaultlib.glbl 
+# Start time: 14:19:17 on Mar 18,2023
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.matrix_3x3_tb(fast)
+# Loading work.matrix_3x3_1bit(fast)
+# Loading work.shift_2h(fast)
+# Loading work.glbl(fast)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.line_shift_ram_0(line_shift_ram_0_arch)#1
+# 1
+# 1
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+add wave -position insertpoint sim:/matrix_3x3_tb/matrix_3x3_1bit_inst/*
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.matrix_3x3_tb(fast)
+# Loading work.matrix_3x3_1bit(fast)
+# Loading work.shift_2h(fast)
+# Loading work.glbl(fast)
+run -all
+# End time: 14:45:23 on Mar 18,2023, Elapsed time: 0:26:06
+# Errors: 0, Warnings: 0

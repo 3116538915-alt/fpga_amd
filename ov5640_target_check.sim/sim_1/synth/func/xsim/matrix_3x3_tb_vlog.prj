@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../ov5640_target_check.srcs/sources_1/ip/clk_wiz_0" \
+"matrix_3x3_tb_func_synth.v" \
+"../../../../../ov5640_target_check.srcs/sources_1/new/erosion.v" \
+"../../../../../ov5640_target_check.srcs/sources_1/new/matrix_3x3_1bit.v" \
+"../../../../../ov5640_target_check.srcs/sources_1/new/shift_3h.v" \
+"../../../../../ov5640_target_check.srcs/sim_1/new/matrix_3x3_tb.v" \
+
+# Do not sort compile order
+nosort

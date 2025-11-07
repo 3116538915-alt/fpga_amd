@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# Vivado v2023.2.2 (64-bit)
+# SW Build 4126759 on Thu Feb  8 23:53:51 MST 2024
+# IP Build 4126054 on Fri Feb  9 11:39:09 MST 2024
+# SharedData Build 4115275 on Tue Jan 30 00:40:57 MST 2024
+# Start of session at: Sun Nov  2 21:45:12 2025
+# Process ID: 15904
+# Current directory: E:/ov5640_target_check1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17080 E:\ov5640_target_check1\ov5640_target_check.xpr
+# Log file: E:/ov5640_target_check1/vivado.log
+# Journal file: E:/ov5640_target_check1\vivado.jou
+# Running On: wow-, OS: Windows, CPU Frequency: 3187 MHz, CPU Physical cores: 12, Host memory: 16890 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/ov5640_target_check1/ov5640_target_check.xpr
+update_compile_order -fileset sources_1
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+open_run impl_1

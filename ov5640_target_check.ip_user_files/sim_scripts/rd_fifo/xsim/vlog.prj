@@ -1,0 +1,7 @@
+verilog xil_defaultlib  \
+"../../../../ov5640_target_check.gen/sources_1/ip/rd_fifo/sim/rd_fifo.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

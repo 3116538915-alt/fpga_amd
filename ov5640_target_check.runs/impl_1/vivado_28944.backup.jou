@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2.2 (64-bit)
+# SW Build 4126759 on Thu Feb  8 23:53:51 MST 2024
+# IP Build 4126054 on Fri Feb  9 11:39:09 MST 2024
+# SharedData Build 4115275 on Tue Jan 30 00:40:57 MST 2024
+# Start of session at: Fri Oct 31 19:21:04 2025
+# Process ID: 28944
+# Current directory: E:/ov5640_target_check1/ov5640_target_check.runs/impl_1
+# Command line: vivado.exe -log ov5640_lcd.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source ov5640_lcd.tcl -notrace
+# Log file: E:/ov5640_target_check1/ov5640_target_check.runs/impl_1/ov5640_lcd.vdi
+# Journal file: E:/ov5640_target_check1/ov5640_target_check.runs/impl_1\vivado.jou
+# Running On: wow-, OS: Windows, CPU Frequency: 3187 MHz, CPU Physical cores: 12, Host memory: 16890 MB
+#-----------------------------------------------------------
+source ov5640_lcd.tcl -notrace
